@@ -9,6 +9,8 @@
 
 # 2. single theme
 
+页面仅包含一种主题，不可切换
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -68,6 +70,8 @@
 
 
 # 3. two theme
+
+页面有浅灰和蓝绿两种主题，可切换，默认蓝绿主题
 
 ```html
 <!DOCTYPE html>
