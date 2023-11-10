@@ -1,10 +1,51 @@
 # 1. initial release
 
+初始版本，不包含任何主题
+
 ```html
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <link rel="shortcut icon" href="http://mctea.one/00_logo/homepage.png"> <!-- link要放在head中 -->
+  <title>云导航</title>
+  <style type="text/css">
+    #box1 {
+      height: 1000px;
+      width: 960px;
+      background-color: white;
+      padding-top: 50px;
+      left: calc(50% - 480px);
+      top: 25px;
+      position: absolute;
+    }
+
+    a {
+      text-decoration: none;
+      color: #258fb8;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="box1">
+
+    <p><strong>
+        <a target="_blank" rel="noopener" href="https://eb.meituan.com/">美团酒店</a>—-
+        <a target="_blank" rel="noopener" href="https://minsu.dianping.com/">美团民宿</a>—-
+        <a target="_blank" rel="noopener" href="https://ebooking.ctrip.com/">携程民宿</a>—-
+        <a target="_blank" rel="noopener" href="https://etax.henan.chinatax.gov.cn/web/dzswj/ythclient/mh.html">河南省电子税务局</a>
+      </strong></p>
 
 
+    <footer>
+      <p>Copyright © 2023</p>
+    </footer>
+  </div>
+</body>
 
-
+</html>
 ```
 
 # 2. single theme
