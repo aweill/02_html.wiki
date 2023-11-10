@@ -1,0 +1,123 @@
+# 1. initial release
+
+```html
+
+
+
+
+```
+
+# 2. single theme
+
+```html
+
+
+
+
+```
+
+
+
+# 3. two theme
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="shortcut icon" href="https://mctea.one/00_logo/homepage.png">
+    <title>云导航</title>
+    <style type="text/css">
+        body {
+            background-color: #303030;
+            color: #258fb8; /* Default color set to 蓝绿 */
+            font-family: Arial, sans-serif;
+        }
+
+        #box1 {
+            height: 1000px;
+            width: 960px;
+            background-color: #303030;
+            padding-top: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 25px;
+            position: absolute;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .theme-buttons-container {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .theme-button {
+            width: 25px;
+            height: 25px;
+            background-color: #303030;
+            color: #CCCCCC;
+            border: 1px solid #CCCCCC;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .theme-button:nth-child(1) {
+            background-color: #CCCCCC;
+        }
+
+        .theme-button:nth-child(2) {
+            background-color: #258fb8;
+        }
+
+        footer {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1">
+        
+        <p><strong>
+            <a target="_blank" rel="noopener" href="https://eb.meituan.com/">美团酒店</a>—-
+            <a target="_blank" rel="noopener" href="https://minsu.dianping.com/">美团民宿</a>—-
+            <a target="_blank" rel="noopener" href="https://ebooking.ctrip.com/">携程民宿</a>—-
+            <a target="_blank" rel="noopener" href="https://etax.henan.chinatax.gov.cn/web/dzswj/ythclient/mh.html">河南省电子税务局</a>
+        </strong></p>
+
+        <footer>
+            <p>Copyright © 2023</p>
+        </footer>
+    </div>
+
+    <!-- Theme buttons -->
+    <div class="theme-buttons-container">
+        <div class="theme-button" onclick="changeTheme('light')"></div>
+        <div class="theme-button" onclick="changeTheme('blue-green')"></div>
+    </div>
+
+    <script>
+        function changeTheme(theme) {
+            const body = document.body;
+            const links = document.querySelectorAll('a');
+
+            if (theme === 'light') {
+                body.style.color = '#CCCCCC';
+                links.forEach(link => link.style.color = '#CCCCCC');
+            } else if (theme === 'blue-green') {
+                body.style.color = '#258fb8';
+                links.forEach(link => link.style.color = '#258fb8');
+            }
+        }
+    </script>
+</body>
+</html>
+```
