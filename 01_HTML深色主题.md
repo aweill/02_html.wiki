@@ -10,10 +10,59 @@
 # 2. single theme
 
 ```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="shortcut icon" href="https://mctea.one/00_logo/homepage.png">
+    <title>云导航</title>
+    <style type="text/css">
+        body {
+            background-color: #303030; /* Set page background color to dark gray */
+            color: #258fb8; /* Set text color to white */
+            font-family: Arial, sans-serif; /* Set font */
+        }
+
+        #box1 {
+            height: 1000px;
+            width: 960px;
+            background-color: #303030;
+            padding-top: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 25px;
+            position: absolute;
+        }
+
+        a {
+            text-decoration: none;
+            color: #258fb8;                 /*浅灰：#CCCCCC，蓝绿色：#258fb8*/
+        }
 
 
 
+        footer {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1">
 
+        <p><strong>
+            <a target="_blank" rel="noopener" href="https://eb.meituan.com/">美团酒店</a>—-
+            <a target="_blank" rel="noopener" href="https://minsu.dianping.com/">美团民宿</a>—-
+            <a target="_blank" rel="noopener" href="https://ebooking.ctrip.com/">携程民宿</a>—-
+            <a target="_blank" rel="noopener" href="https://etax.henan.chinatax.gov.cn/web/dzswj/ythclient/mh.html">河南省电子税务局</a>
+        </strong></p>
+
+
+        <footer>
+            <p>Copyright © 2023</p>
+        </footer>
+    </div>
+</body>
+</html>
 ```
 
 
